@@ -204,6 +204,7 @@ export default function SpotPanel({ lang, state, update }: PanelProps) {
                   )}
                 </span>
               </div>
+              <p className="rule-shift">{tr(lang,'手牌和底池不变。普通桌没有额外结算，有限局每人最多拿一个标记，无限局可以累积标记，持有至少三个时结算翻倍。','Same hand and pot. Plain play has no side settlement. Finite play caps each seat at one mark. Infinite play allows stacking and doubles the mark value from three marks.')}</p>
               <div className="comparison-list">
                 {result.rows.map((row, i) => (
                   <article
@@ -224,6 +225,7 @@ export default function SpotPanel({ lang, state, update }: PanelProps) {
                     </div>
                     <p className="caption">
                       {tr(lang, '跟注相对弃牌的价值', 'Call minus fold value')}
+                      {i>0 && <b className="rule-delta">{tr(lang, ' · 较上一条规则 ', ' · vs previous rule ')}{signed(row.delta-result.rows[i-1].delta)} BB</b>}
                     </p>
                     <div className="equation">
                       <span>

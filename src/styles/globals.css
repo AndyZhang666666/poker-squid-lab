@@ -1613,3 +1613,6 @@ html[data-motion='reduced'] *::after {
   opacity: 1;
   background: var(--bg-0);
 }
+
+.rule-shift{margin:14px 0;padding-left:12px;border-left:2px solid currentColor;font-size:14px;line-height:1.7}
+.rule-delta{color:var(--ink,currentColor);font-weight:650;font-variant-numeric:tabular-nums}
