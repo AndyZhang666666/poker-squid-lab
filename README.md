@@ -2,7 +2,9 @@
 
 [在线体验](https://andyzhang666666.github.io/poker-squid-lab/) · [规则沙盘](https://andyzhang666666.github.io/poker-squid-lab/#sandbox) · [局面挑战](https://andyzhang666666.github.io/poker-squid-lab/#challenges) · [English](README.en.md)
 
-同样一手牌，换一种规则，争夺它的价值为什么变了？
+**同一手牌，底池收益没变，为什么结算会变？**
+
+[进入规则沙盘](https://andyzhang666666.github.io/poker-squid-lab/#sandbox)，载入首屏六手历史。先回到第一手，再走到第六手，切换有限和无限规则。核对同一座位重复获标时的计价份数，最后看结算账本。没结算的标记只是计价依据。
 
 先选跟注或弃牌，再看普通德州、有限鱿鱼和无限鱿鱼的差异。把主池收益与附加结算分开，才能解释同一局面为什么会得到不同结果。
 

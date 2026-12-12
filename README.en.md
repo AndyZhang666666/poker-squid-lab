@@ -2,7 +2,9 @@
 
 [Open the lab](https://andyzhang666666.github.io/poker-squid-lab/) · [Rule sandbox](https://andyzhang666666.github.io/poker-squid-lab/#sandbox) · [Spot challenges](https://andyzhang666666.github.io/poker-squid-lab/#challenges) · [中文](README.md)
 
-The same hand. A different rule. What changes its value?
+**Same main pot, different settlement. What changed?**
+
+[Open the sandbox](https://andyzhang666666.github.io/poker-squid-lab/#sandbox) and load the six-hand example. Step back to the first hand, then replay to hand six. Switch between finite and infinite rules and compare repeated awards to the same seat. Units on the board are provisional until settlement.
 
 Choose call or fold before revealing chip EV and side payments under plain Hold’em, finite squid and an explicit infinite preset. Replay main-pot outcomes, inspect every transfer, then practise twelve short spots.
 
