@@ -112,7 +112,7 @@ export default function Page() {
     <>
       <header className="site-header">
         <div className="header-line">
-          <a href="https://andyzhang666666.github.io/#projects" className="back-link">
+          <a href="/works/#project-squid-lab" className="back-link">
             ← {tr(lang, 'Andy 的作品', 'Andy’s work')}
           </a>
           <div className="header-tools">
